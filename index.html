@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida - Josué Mamani Gareca</title>
+    <style>
+        :root {
+            --primary-color: #1e293b;
+            --secondary-color: #2563eb;
+            --text-color: #334155;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border-color);
+        }
+
+        /* 1. Datos personales & Header */
+        .profile-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 25px;
+            margin-bottom: 30px;
+        }
+
+        .profile-info h1 {
+            color: var(--primary-color);
+            margin: 0 0 10px 0;
+            font-size: 1.8rem;
+        }
+
+        .contact-data p {
+            margin: 4px 0;
+            font-size: 0.95rem;
+        }
+
+        .profile-photo {
+            width: 130px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid var(--secondary-color);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Secciones */
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            color: var(--secondary-color);
+            font-size: 1.25rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 6px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+            margin: 0;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .sub-category {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-top: 12px;
+            margin-bottom: 6px;
+        }
+
+        .text-justify {
+            text-align: justify;
+            text-justify: inter-word;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .profile-header {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+            .profile-photo {
+                width: 120px;
+                height: 140px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- 1. Datos personales -->
+    <header class="profile-header">
+        <div class="profile-info">
+            <h1>1. Datos personales</h1>
+            <div class="contact-data">
+                <p><strong>Nombre y apellidos:</strong> Josué Mamani Gareca</p>
+                <p><strong>Teléfono:</strong> 64667695</p>
+                <p><strong>Correo Electrónico:</strong> reeybyn21@gmail.com</p>
+                <p><strong>Ciudad/País:</strong> Sucre/Bolivia</p>
+            </div>
+        </div>
+        <!-- Imagen extraída y optimizada para web -->
+        <img class="profile-photo" src="https://i.ibb.co/3ykG83G/josue-photo.png" alt="Foto de Josué Mamani Gareca">
+    </header>
+
+    <!-- 2. Formación académica -->
+    <section class="section">
+        <h2 class="section-title">2. Formación académica</h2>
+        <ul>
+            <li><strong>Educación Secundaria:</strong> Bachiller en Educación Secundaria - Uncía 2025</li>
+        </ul>
+    </section>
+
+    <!-- 3. Idiomas -->
+    <section class="section">
+        <h2 class="section-title">3. Idiomas</h2>
+        <ul>
+            <li><strong>Español/Castellano:</strong> Lengua materna.</li>
+        </ul>
+    </section>
+
+    <!-- 4. Experiencia Profesional -->
+    <section class="section">
+        <h2 class="section-title">4. Experiencia Profesional</h2>
+        
+        <div class="sub-category">Experiencia laboral:</div>
+        <p><strong>Auxiliar en panadería Don Pedro, Uncía (Enero/2024 - Diciembre/2025):</strong></p>
+        <ul>
+            <li>Atención al cliente y colaboración en el área de trabajo.</li>
+            <li>Demostración de responsabilidad, y capacidad de trabajo en equipo.</li>
+        </ul>
+
+        <div class="sub-category">Proyectos de programación:</div>
+        <ul>
+            <li>Desarrollo de aplicaciones utilizando <strong>C++</strong> como lenguaje principal.</li>
+            <li>Aplicación de conceptos básicos de lógica de programación y estructura de software.</li>
+        </ul>
+    </section>
+
+    <!-- 5. Habilidades o competencias -->
+    <section class="section">
+        <h2 class="section-title">5. Habilidades o competencias</h2>
+        <ul>
+            <li><strong>Responsabilidad y puntualidad:</strong> Adquiridas en el ámbito laboral.</li>
+            <li><strong>Trabajo en equipo:</strong> Capacidad de adaptación y colaboración eficaz.</li>
+            <li><strong>Capacidad autodidacta:</strong> Disposición para aprender herramientas tecnológicas por cuenta propia.</li>
+        </ul>
+    </section>
+
+    <!-- 6. Otros Cursos y Seminarios -->
+    <section class="section">
+        <h2 class="section-title">6. Otros Cursos y Seminarios</h2>
+        <ul>
+            <li><strong>Formación Autodidacta en Desarrollo Web y Software:</strong> Cursos online e independientes (plataformas de video).</li>
+            <li>Aprendizaje continuo en fundamentos de programación y creación de plataformas web.</li>
+        </ul>
+    </section>
+
+    <!-- 7. Motivo por el cual escogió la carrera que está estudiando -->
+    <section class="section">
+        <h2 class="section-title">7. Motivo por el cual escogió la carrera que está estudiando</h2>
+        <div class="text-justify">
+            <p>La decisión de cursar la carrera de Ciencias de la Computación ha sido el resultado de una evolución natural que combina mis intereses de infancia, mis vivencias durante etapas clave y mis aspiraciones profesionales de cara al futuro.</p>
+            <p>Desde muy joven, crecí en un entorno donde la tecnología representó mi principal fuente de entretenimiento y diversión. La televisión, los videojuegos y los videos en la computadora no solo formaron parte de mi rutina diaria, sino que despertaron en mí una profunda curiosidad por comprender cómo funcionaban por dentro esas herramientas visuales e interactivas. Este vínculo se fortaleció de forma significativa durante el confinamiento por la pandemia del COVID-19; en ese periodo de cuarentena, la tecnología no solo fue mi mayor distracción, sino también una ventana que me permitió explorar el alcance real del desarrollo de software.</p>
+            <p>Fue precisamente en esa etapa cuando empecé a investigar sobre el impacto de la programación en la vida cotidiana y a observar el papel fundamental que desempeñan los programadores en el mundo actual. Descubrí cómo desarrolladores exitosos y visionarios lograron construir desde cero gigantes tecnológicos como Facebook y diversas redes sociales, plataformas que hoy no solo conectan a miles de millones de personas, sino que generan ingresos multimillonarios. Entender la magnitud de este mercado y la capacidad que tiene el código de escalar a nivel global transformó por completo mi visión sobre lo que parecía ser un simple pasatiempo.</p>
+            <p>A esta fascinación técnica y de impacto global se sumó la perspectiva económica y la oportunidad de mercado en mi país, Bolivia. Al investigar el entorno laboral local, identifiqué que la creación de una plataforma o sistema informático para una empresa o negocio puede significar ingresos competitivos, cobrando montos que parten desde los 1000 bolivianos por proyectos básicos y que aumentan considerablemente según la complejidad del desarrollo. Constatar que existe una demanda real y una oportunidad rentable para generar ingresos independientes a través de la creación de soluciones digitales consolidó mi decisión de volcarme de lleno a esta profesión.</p>
+            <p>Por otro lado, a nivel académico siempre he sentido un gusto particular por las matemáticas y el razonamiento lógico. La carrera de Ciencias de la Computación exige constantemente la resolución de problemas complejos, la optimización de procesos y el pensamiento analítico, aspectos que disfruto enormemente abordar.</p>
+            <p>Finalmente, mi mayor meta y motivación personal en esta disciplina es combinar la lógica con la creatividad para desarrollar aplicaciones innovadoras o incluso un videojuego que trascienda fronteras y alcance popularidad a nivel internacional. Saber que mediante las Ciencias de la Computación poseo las herramientas para convertir una idea en un producto funcional consumido en todo el mundo es la razón fundamental por la cual decidí asumir este reto profesional.</p>
+        </div>
+    </section>
+
+    <!-- 8. Referencias personales -->
+    <section class="section">
+        <h2 class="section-title">8. Referencias personales</h2>
+        <ul>
+            <li><strong>Referencia 1:</strong> Pedro Mamani Titicaya - Dueño de la Panadería Don Pedro - <strong>Telf:</strong> 64669785</li>
+        </ul>
+    </section>
+
+</div>
+
+</body>
+</html>
